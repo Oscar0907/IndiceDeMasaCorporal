@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculo_De_Indice_De_Masa_Corporal", "Calculo_De_Indice_De_Masa_Corporal\Calculo_De_Indice_De_Masa_Corporal.csproj", "{B3407D62-24BE-44D4-8B90-86CFFB118CDB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IMC.GUI", "IMC.GUI\IMC.GUI.csproj", "{0FC9B431-A4B4-4622-89D4-DE4C22CB4DF3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,11 @@ Global
 		{B3407D62-24BE-44D4-8B90-86CFFB118CDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B3407D62-24BE-44D4-8B90-86CFFB118CDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B3407D62-24BE-44D4-8B90-86CFFB118CDB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0FC9B431-A4B4-4622-89D4-DE4C22CB4DF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FC9B431-A4B4-4622-89D4-DE4C22CB4DF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FC9B431-A4B4-4622-89D4-DE4C22CB4DF3}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{0FC9B431-A4B4-4622-89D4-DE4C22CB4DF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FC9B431-A4B4-4622-89D4-DE4C22CB4DF3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
