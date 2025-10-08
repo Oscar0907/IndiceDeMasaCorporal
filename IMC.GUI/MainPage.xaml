@@ -6,8 +6,8 @@
              Shell.BackgroundColor="#512BD4">
 
     <ScrollView>
-        
-    
+
+
         <VerticalStackLayout
             Margin="24"
             Spacing="24">
@@ -18,20 +18,24 @@
                     <Label Text="Peso en Kilogramos"
                            FontSize="Small"/>
                     <Entry
-                        FontSize="Small"/>
+                        FontSize="Small"
+                        x:Name="PesoEntry"/>
                     <Label Text="Altura en Metros"
                            FontSize="Small"/>
                     <Entry
-                        FontSize="Small"/>
+                        FontSize="Small"
+                        x:Name="EstaturaEntry"/>
                 </VerticalStackLayout>
             </Border>
             <HorizontalStackLayout
                 HorizontalOptions="Center"
                 Spacing="36">
                 <Button Text="Calcular"
-                        FontSize="Small"/>
+                        FontSize="Small"
+                        Clicked="OnCalcularButtonClicked"/>
                 <Button Text="Limpiar"
-                        FontSize="Small"/>
+                        FontSize="Small"
+                        Clicked="OnLimpiarButtonClicked"/>
 
             </HorizontalStackLayout>
             <Border
@@ -39,7 +43,7 @@
                 Padding="16">
                 <Border.StrokeShape>
                     <RoundRectangle CornerRadius="10"/>
-            </Border.StrokeShape>
+                </Border.StrokeShape>
                 <VerticalStackLayout
                     Spacing="4">
                     <Label Text="El IMC de la persona es:"
@@ -47,13 +51,15 @@
                     <Label Text="24.1234"
                            FontSize="Medium"
                            FontAttributes="Bold"
-                           HorizontalOptions="Center"/>
+                           HorizontalOptions="Center"
+                           x:Name="ImcLabel"/>
                     <Label Text="La situacion nutricional de la persona es:"
                            FontSize="Small"/>
-                    <Label Text="Peso normal"
+                    <Label 
                            FontSize="Medium"
                            FontAttributes="Bold"
-                           HorizontalOptions="Center"/>
+                           HorizontalOptions="Center"
+                           x:Name="SituacionNutricionalLabel"/>
                 </VerticalStackLayout>
             </Border>
         </VerticalStackLayout>
