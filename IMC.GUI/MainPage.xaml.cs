@@ -7,6 +7,7 @@
         public MainPage()
         {
             InitializeComponent();
+            LimpiarInformacion();
         }
 
         private void OnCalcularButtonClicked(object sender, EventArgs e)
@@ -20,9 +21,20 @@
 
         private void OnLimpiarButtonClicked(object sender, EventArgs e)
         {
-            PesoEntry.Text =  string.Empty;
-            EstaturaEntry.Text = string.Empty;
+            NewMethod();
+        }
 
+        private void NewMethod()
+        {
+            LimpiarInformacion();
+        }
+
+        private void LimpiarInformacion()
+        {
+            PesoEntry.Text = string.Empty;
+            EstaturaEntry.Text = string.Empty;
+            SituacionNutricionalLabel.Text = string.Empty;
+            ImcLabel.Text = string.Empty;
         }
 
         private decimal IndiceDeMasaCorporal(decimal peso, decimal estatura)
@@ -48,7 +60,7 @@
             {
                 return "Obesidad";
             }
-                return "obesidad extrema";           
+                return "obesidad extrema";               
         }
     }
 }
