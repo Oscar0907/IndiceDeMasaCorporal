@@ -19,7 +19,8 @@
                            FontSize="Small"/>
                     <Entry
                         FontSize="Small"
-                        x:Name="PesoEntry"/>
+                        x:Name="PesoEntry"
+                        Grid.Column="1"/>
                     <Label Text="Altura en Metros"
                            FontSize="Small"/>
                     <Entry
