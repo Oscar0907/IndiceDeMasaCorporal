@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\IMC.Model\IMC.Model.csproj" />
+    <PackageReference Include="IMC.Model" Version="1.0.0" />
   </ItemGroup>
 
 </Project>
